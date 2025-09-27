@@ -1,0 +1,8 @@
+{
+  "up": false,
+  "down": true,
+  "left": true,
+  "right": true,
+  "play": false,
+  "stop": true
+}
